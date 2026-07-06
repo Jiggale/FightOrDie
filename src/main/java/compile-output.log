@@ -1,0 +1,25 @@
+C:\Users\wjm\Desktop\旧作业\Java\大作业\Fight Or Die\src\main\java\com\fod\system\engine\GameEngine.java:89: 错误: 找不到符号
+        try (LoggerUtil.TimingTimer timer = LoggerUtil.startTimer(log, "gameStart")) {
+                       ^
+  符号:   类 TimingTimer
+  位置: 类 LoggerUtil
+C:\Users\wjm\Desktop\旧作业\Java\大作业\Fight Or Die\src\main\java\com\fod\system\engine\GameEngine.java:94: 错误: GameEvent是抽象的; 无法实例化
+            eventBus.publish(new GameEvent(GameEvent.EventType.GAME_START, "GameEngine"));
+                             ^
+C:\Users\wjm\Desktop\旧作业\Java\大作业\Fight Or Die\src\main\java\com\fod\system\engine\GameEngine.java:397: 错误: GameEvent是抽象的; 无法实例化
+        eventBus.publish(new GameEvent(GameEvent.EventType.SCENE_ENTERED, "GameEngine"));
+                         ^
+C:\Users\wjm\Desktop\旧作业\Java\大作业\Fight Or Die\src\main\java\com\fod\system\engine\GameEngine.java:425: 错误: GameEvent是抽象的; 无法实例化
+                eventBus.publish(new GameEvent(GameEvent.EventType.QUEST_ACCEPTED, "GameEngine"));
+                                 ^
+C:\Users\wjm\Desktop\旧作业\Java\大作业\Fight Or Die\src\main\java\com\fod\system\engine\GameEngine.java:474: 错误: GameEvent是抽象的; 无法实例化
+            eventBus.publish(new GameEvent(GameEvent.EventType.GAME_EXIT, "GameEngine"));
+                             ^
+C:\Users\wjm\Desktop\旧作业\Java\大作业\Fight Or Die\src\main\java\com\fod\system\factory\EntityFactory.java:61: 错误: 不兼容的类型: Equipment无法转换为Item
+                                .attackBonus(5).value(30).build(), 0.15))
+                                                               ^
+C:\Users\wjm\Desktop\旧作业\Java\大作业\Fight Or Die\src\main\java\com\fod\system\factory\EntityFactory.java:76: 错误: 不兼容的类型: Equipment无法转换为Item
+                                .defenseBonus(20).requiredLevel(8).value(500).build(), 0.5))
+                                                                                   ^
+注: 某些消息已经过简化; 请使用 -Xdiags:verbose 重新编译以获得完整输出
+7 个错误
